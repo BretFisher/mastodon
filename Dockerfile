@@ -3,7 +3,7 @@
 ARG TARGETPLATFORM=${TARGETPLATFORM}
 ARG BUILDPLATFORM=${BUILDPLATFORM}
 
-FROM cgr.dev/chainguard/ruby:latest@sha256:7775e6338a33ce18ee0dbd2d9508efa3cb6f53c86b52612160999a2e7c8b332e AS ruby-prod
+FROM cgr.dev/chainguard/ruby:latest@sha256:ca87a3a456253ed7f846adf96ba0de56d2b523acd2ed917198b15bf9b887fc93 AS ruby-prod
 
 ARG MASTODON_VERSION_PRERELEASE=""
 ARG MASTODON_VERSION_METADATA=""
@@ -39,7 +39,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-o", "errexit", "-c"]
 
 ARG TARGETPLATFORM
 
-FROM cgr.dev/chainguard/ruby:latest-dev@sha256:5272c0d07efc85cafb5e0d710eccb321468d7b1071c7329dfae8416ee9ae5f79 AS ruby-dev
+FROM cgr.dev/chainguard/ruby:latest-dev@sha256:fdee2b818fb233ac95a4ef1a541b1d1628bb612893feac4e9bc321daf7ea8624 AS ruby-dev
 USER root
 
 # Resulting version string is vX.X.X-MASTODON_VERSION_PRERELEASE+MASTODON_VERSION_METADATA
